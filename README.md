@@ -78,10 +78,8 @@ If you're using [nix](https://nixos.org/guides/install-nix.html), this command s
 
 ```sh
 $ nix-shell --command 'cargo install cargo-instruments' --pure -p \
-	darwin.apple_sdk.frameworks.SystemConfiguration \
-	darwin.apple_sdk.frameworks.CoreServices \
-	rustc cargo sccache libgit2 pkg-config libiconv \
-	llvmPackages_13.libclang openssl
+            rustc cargo sccache libgit2 pkg-config libiconv \
+            llvmPackages_21.libclang openssl
 ```
 
 ## Usage
