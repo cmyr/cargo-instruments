@@ -261,7 +261,7 @@ dependencies = [
  "cargo-credential-macos-keychain",
  "cargo-credential-wincred",
  "cargo-platform",
- "cargo-util",
+ "cargo-util 0.2.33",
  "cargo-util-schemas",
  "cargo-util-terminal",
  "clap",
@@ -429,6 +429,30 @@ dependencies = [
 ]
 
 [[package]]
+name = "cargo-util"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5a182dc6926394eca3b6f771c56e4de08d5b938af317dd83ab2b2a524ea7f578"
+dependencies = [
+ "anyhow",
+ "core-foundation",
+ "filetime",
+ "hex",
+ "ignore",
+ "jobserver",
+ "libc",
+ "miow",
+ "portable-atomic",
+ "same-file",
+ "sha2",
+ "shell-escape",
+ "tempfile",
+ "tracing",
+ "walkdir",
+ "windows-sys",
+]
+
+[[package]]
 name = "cargo-util-schemas"
 version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -447,9 +471,9 @@ dependencies = [
 
 [[package]]
 name = "cargo-util-terminal"
-version = "0.1.3"
+version = "0.1.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2f9e4b9b1629251f42ca7774d39a94486e575bf6629cfc20d5e99a04663fb7bd"
+checksum = "06065d7ce104e29991464278b49de96a9d1eb951c94790b3e395ac861c1dc921"
 dependencies = [
  "annotate-snippets",
  "anstream",
@@ -457,7 +481,7 @@ dependencies = [
  "anstyle-hyperlink",
  "anstyle-progress",
  "anyhow",
- "cargo-util",
+ "cargo-util 0.3.0",
  "libc",
  "serde",
  "serde_json",
